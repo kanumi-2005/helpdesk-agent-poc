@@ -1,0 +1,74 @@
+TechZone Helpdesk Agent - Lab Buoi 1
+============================================================
+Execution time: 2026-12-14T22:40:31
+============================================================
+
+TEST CASE 1
+------------------------------------------------------------
+Customer: Where is my order ORD1001?
+
+[Execution Trace]
+[Classifier] Classifying customer request...
+[Classifier Result] {"intent":"order_status","order_id":"ORD1001","phone":null}
+
+[Agent] Step 1/5
+[Tool] lookup_order({'order_id': 'ORD1001'})
+[Tool Result] {"order_id": "ORD1001", "customer_name": "Nguyen Van A", "phone": "0901234567", "items": [{"product_id": "P001", "product_name": "Logitech MX Master 3S", "quantity": 1}], "total_price": 2500000, "status": "shipping", "shipping_address": "Ho Chi Minh City"}
+
+[Agent] Step 2/5
+
+[Final Response]
+Hi Nguyen Van A,
+
+Thanks for reaching out! Here's the latest status for your order **ORD1001**:
+
+- **Status:** Shipping 🚚
+- **Item:** Logitech MX Master 3S (×1)
+- **Total:** 2,500,000 VND
+- **Shipping to:** Ho Chi Minh City
+
+Your order is currently on its way to you. If you have any further questions or need help, feel free to ask!
+
+============================================================
+
+TEST CASE 2
+------------------------------------------------------------
+Customer: Is Dell Monitor 27 inch available?
+
+[Execution Trace]
+[Classifier] Classifying customer request...
+[Classifier Result] {"intent":"product_availability","order_id":null,"phone":null}
+
+[Agent] Step 1/5
+[Tool] lookup_inventory({'product_name': 'Dell Monitor 27 inch'})
+[Tool Result] {"product_id": "P002", "product_name": "Dell Monitor 27 inch", "stock": 0, "available": false}
+
+[Agent] Step 2/5
+
+[Final Response]
+Unfortunately, the Dell Monitor 27 inch is currently **out of stock** and not available for purchase.
+
+If you'd like, I can help you check the availability of a different product, or you can check back later as stock levels may change. Is there anything else I can assist you with?
+
+============================================================
+
+TEST CASE 3
+------------------------------------------------------------
+Customer: Where is my order ORD9999?
+
+[Execution Trace]
+[Classifier] Classifying customer request...
+[Classifier Result] {"intent":"order_status","order_id":"ORD9999","phone":null}
+
+[Agent] Step 1/5
+[Tool] lookup_order({'order_id': 'ORD9999'})
+[Tool Result] Order ORD9999 was not found.
+
+[Agent] Step 2/5
+
+[Final Response]
+I'm sorry, but I couldn't find an order with the ID **ORD9999** in our system.
+
+Could you please double-check the order ID? You can find it in your order confirmation email or in your account under "Order History." Once you have the correct ID, I'd be happy to look it up for you.
+
+============================================================

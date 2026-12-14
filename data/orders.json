@@ -1,0 +1,47 @@
+[
+    {
+        "order_id": "ORD1001",
+        "customer_name": "Nguyen Van A",
+        "phone": "0901234567",
+        "items": [
+            {
+                "product_id": "P001",
+                "product_name": "Logitech MX Master 3S",
+                "quantity": 1
+            }
+        ],
+        "total_price": 2500000,
+        "status": "shipping",
+        "shipping_address": "Ho Chi Minh City"
+    },
+    {
+        "order_id": "ORD1002",
+        "customer_name": "Tran Thi B",
+        "phone": "0912345678",
+        "items": [
+            {
+                "product_id": "P002",
+                "product_name": "Dell Monitor 27 inch",
+                "quantity": 2
+            }
+        ],
+        "total_price": 8000000,
+        "status": "processing",
+        "shipping_address": "Hanoi"
+    },
+    {
+        "order_id": "ORD1003",
+        "customer_name": "Le Van C",
+        "phone": "0987654321",
+        "items": [
+            {
+                "product_id": "P003",
+                "product_name": "Mechanical Keyboard",
+                "quantity": 1
+            }
+        ],
+        "total_price": 1500000,
+        "status": "delivered",
+        "shipping_address": "Da Nang"
+    }
+]

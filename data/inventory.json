@@ -1,0 +1,22 @@
+[
+    {
+        "product_id": "P001",
+        "product_name": "Logitech MX Master 3S",
+        "stock": 15
+    },
+    {
+        "product_id": "P002",
+        "product_name": "Dell Monitor 27 inch",
+        "stock": 0
+    },
+    {
+        "product_id": "P003",
+        "product_name": "Mechanical Keyboard",
+        "stock": 8
+    },
+    {
+        "product_id": "P004",
+        "product_name": "Gaming Mouse",
+        "stock": 25
+    }
+]
